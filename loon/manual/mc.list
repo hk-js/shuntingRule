@@ -46,3 +46,8 @@ DOMAIN-SUFFIX,bulianglin.com
 
 # onekey
 DOMAIN-SUFFIX,onekey.so
+
+# eSIM 与交易平台
+DOMAIN-SUFFIX,kitesim.co
+DOMAIN-SUFFIX,dedione.com
+DOMAIN-SUFFIX,backpack.exchange
