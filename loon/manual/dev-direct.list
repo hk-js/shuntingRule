@@ -1,44 +1,43 @@
-# Azure DevOps
-DOMAIN-SUFFIX,live.com,DIRECT
-DOMAIN-SUFFIX,dev.azure.com,DIRECT
-DOMAIN-SUFFIX,ssh.dev.azure.com,DIRECT
-DOMAIN-SUFFIX,login.microsoftonline.com,DIRECT
+# NAME: McDevDirect
 
-#DOMAIN-SUFFIX,visualstudio.com,DIRECT
-#DOMAIN-SUFFIX,vsassets.io,DIRECT
-#DOMAIN-SUFFIX,dev.azureedge.net,DIRECT
-#DOMAIN-SUFFIX,azureedge.net,DIRECT
-#DOMAIN-SUFFIX,blob.core.windows.net,DIRECT
-#DOMAIN-SUFFIX,pkgs.visualstudio.com,DIRECT
-#DOMAIN-SUFFIX,servicebus.windows.net,DIRECT
+# Azure DevOps
+DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,dev.azure.com
+DOMAIN-SUFFIX,ssh.dev.azure.com
+DOMAIN-SUFFIX,login.microsoftonline.com
+
+# DOMAIN-SUFFIX,visualstudio.com
+# DOMAIN-SUFFIX,vsassets.io
+# DOMAIN-SUFFIX,dev.azureedge.net
+# DOMAIN-SUFFIX,azureedge.net
+# DOMAIN-SUFFIX,blob.core.windows.net
+# DOMAIN-SUFFIX,pkgs.visualstudio.com
+# DOMAIN-SUFFIX,servicebus.windows.net
 
 # Microsoft / Teams / Office
-DOMAIN-SUFFIX,microsoft.com,DIRECT
+DOMAIN-SUFFIX,microsoft.com
 
-DOMAIN-SUFFIX,microsoftusercontent.com,DIRECT
-DOMAIN-SUFFIX,msauth.net,DIRECT
-DOMAIN-SUFFIX,msftauth.net,DIRECT
-DOMAIN-SUFFIX,msidentity.com,DIRECT
-DOMAIN-SUFFIX,trafficmanager.net,DIRECT
-DOMAIN-SUFFIX,windows.net,DIRECT
-DOMAIN-SUFFIX,office.com,DIRECT
-DOMAIN-SUFFIX,office365.com,DIRECT
-DOMAIN-SUFFIX,microsoft365.com,DIRECT
-DOMAIN-SUFFIX,teams.live.com,DIRECT
-DOMAIN-SUFFIX,skype.com,DIRECT
-DOMAIN-SUFFIX,skypeforbusiness.com,DIRECT
-DOMAIN-SUFFIX,lync.com,DIRECT
+DOMAIN-SUFFIX,microsoftusercontent.com
+DOMAIN-SUFFIX,msauth.net
+DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,msidentity.com
+DOMAIN-SUFFIX,trafficmanager.net
+DOMAIN-SUFFIX,windows.net
+DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,microsoft365.com
+DOMAIN-SUFFIX,teams.live.com
+DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,skypeforbusiness.com
+DOMAIN-SUFFIX,lync.com
 
 # 其他
-# DOMAIN-SUFFIX,1password.com,DIRECT
-
+# DOMAIN-SUFFIX,1password.com
 
 # Cloudflare Tunnel
-DOMAIN-SUFFIX,argotunnel.com,DIRECT
-DOMAIN,api.cloudflare.com,DIRECT
+DOMAIN-SUFFIX,argotunnel.com
+DOMAIN,api.cloudflare.com
 
-DOMAIN-SUFFIX,argotunnel.com,DIRECT
-DOMAIN,region1.v2.argotunnel.com,DIRECT
-DOMAIN,region2.v2.argotunnel.com,DIRECT
-DOMAIN,cfd-features.argotunnel.com,DIRECT
-DOMAIN,api.cloudflare.com,DIRECT
+DOMAIN,region1.v2.argotunnel.com
+DOMAIN,region2.v2.argotunnel.com
+DOMAIN,cfd-features.argotunnel.com

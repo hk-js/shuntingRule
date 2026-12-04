@@ -1,8 +1,7 @@
-# NAME: MyAI
+# NAME: McManualProxy
 # AUTHOR: k
 # REPO: https://github.com/hk-js/shuntingRule/edit/main/loon/manual/mc.list
-# UPDATED: 2026-06-12
-# MyAI TOTAL:
+# UPDATED: 2026-12-04
 
 # 社区
 DOMAIN-SUFFIX,linux.do
@@ -40,16 +39,10 @@ DOMAIN-SUFFIX,akile.io
 DOMAIN-SUFFIX,folo.is
 DOMAIN-SUFFIX,search-sharp.com
 
-# SUFFIX
-DOMAIN-SUFFIX,runtufenxiang.com
+# 网络工具与资讯
 DOMAIN-SUFFIX,qiangwaikan.com
-DOMAIN-SUFFIX,apkpure.com
-DOMAIN-SUFFIX,apk.support
-DOMAIN-SUFFIX,macupdater-backend.com
 DOMAIN-SUFFIX,v2rayssr.com
 DOMAIN-SUFFIX,bulianglin.com
 
 # onekey
 DOMAIN-SUFFIX,onekey.so
-
-

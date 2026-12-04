@@ -1,29 +1,30 @@
+# NAME: Antigravity
 
-# ===== Google Antigravity =====
+# Google Antigravity
 
-DOMAIN,antigravity.google,代理
-DOMAIN,antigravity-unleash.goog,代理
+DOMAIN,antigravity.google
+DOMAIN,antigravity-unleash.goog
 
 # Google AI Developer Tools
-DOMAIN,businessaicode.googleapis.com,代理
-DOMAIN,businessaicode.us.rep.googleapis.com,代理
-DOMAIN,businessaicode.eu.rep.googleapis.com,代理
-DOMAIN,businessaicode.mtls.googleapis.com,代理
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
 
 # Gemini / Vertex AI
-DOMAIN,aiplatform.googleapis.com,代理
-DOMAIN,aiplatform.us.rep.googleapis.com,代理
-DOMAIN,aiplatform.eu.rep.googleapis.com,代理
-DOMAIN,aiplatform.mtls.googleapis.com,代理
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
 
 # Cloud Code
-DOMAIN,cloudcode-pa.googleapis.com,代理
+DOMAIN,cloudcode-pa.googleapis.com
 
 # Discovery Engine
-DOMAIN,discoveryengine.googleapis.com,代理
-DOMAIN,us-discoveryengine.googleapis.com,代理
-DOMAIN,eu-discoveryengine.googleapis.com,代理
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
 
 # Google OAuth 登录
-DOMAIN,accounts.google.com,代理
-DOMAIN,oauth2.googleapis.com,代理
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
