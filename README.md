@@ -11,7 +11,7 @@
 
 - `loon/manual/antigravity.list`：Google Antigravity 和相关 Google AI 服务。
 - `loon/manual/eu.list`：欧洲线路相关规则。
-- `loon/manual/mc.list`：手动维护的通用代理规则。
+- `loon/manual/proxy.list`：手动维护的通用代理规则。
 - `loon/manual/hk.list`：使用 `HK` 策略的香港服务规则。
 - `loon/manual/dev-direct.list`：Azure DevOps、Microsoft 服务和 Cloudflare Tunnel 的可选直连规则。
 - `loon/manual/direct.list`：从 Loon 本地配置迁入的常用国内域名、局域网 IPv4 和大陆 IP 直连规则。
