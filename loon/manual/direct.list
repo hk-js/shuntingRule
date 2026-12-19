@@ -32,9 +32,11 @@ DOMAIN-SUFFIX,126.net
 DOMAIN-SUFFIX,163.com
 
 # teams
-DOMAIN-SUFFIX,data.microsoft.com
+DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,office.net
+DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,skype.com
+DOMAIN-SUFFIX,appcenter.ms
 
 # 本机回环和局域网 IPv4
 IP-CIDR,127.0.0.0/8,no-resolve
