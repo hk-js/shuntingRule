@@ -37,6 +37,7 @@ DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,appcenter.ms
+DOMAIN-SUFFIX,core.microsoft
 
 # 本机回环和局域网 IPv4
 IP-CIDR,127.0.0.0/8,no-resolve
